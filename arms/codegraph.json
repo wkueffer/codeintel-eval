@@ -1,0 +1,35 @@
+{
+  "_about": "Arms for CodeGraph 1.6.4 (github.com/colbymchenry/codegraph, MIT). Run tools/setup_codegraph.sh first. An arms file runs commands: review it like code. Tool commands get only PATH, LANG, a throwaway HOME and the variables named here. {here} is this file's folder, {root} is the snapshot the agent works in.",
+  "baseline": {},
+  "method-only": {
+    "instructions_file": "{here}/../skills/change-blast-radius/SKILL.grep-control.md"
+  },
+  "codegraph-as-shipped": {
+    "index": ["{here}/../vendor/node_modules/.bin/codegraph", "init", "-y", "."],
+    "index_env": {"CODEGRAPH_TELEMETRY": "0", "DO_NOT_TRACK": "1", "CODEGRAPH_NO_DOWNLOAD": "1"},
+    "mcp": {
+      "codegraph": {
+        "command": "{here}/../vendor/node_modules/.bin/codegraph",
+        "args": ["serve", "--mcp", "--path", "{root}"],
+        "env": {"CODEGRAPH_TELEMETRY": "0", "DO_NOT_TRACK": "1", "CODEGRAPH_NO_DOWNLOAD": "1"}
+      }
+    },
+    "instructions_file": "{here}/../vendor/codegraph-instructions.md",
+    "version": "1.6.4",
+    "control": "baseline"
+  },
+  "codegraph-with-skill": {
+    "index": ["{here}/../vendor/node_modules/.bin/codegraph", "init", "-y", "."],
+    "index_env": {"CODEGRAPH_TELEMETRY": "0", "DO_NOT_TRACK": "1", "CODEGRAPH_NO_DOWNLOAD": "1"},
+    "mcp": {
+      "codegraph": {
+        "command": "{here}/../vendor/node_modules/.bin/codegraph",
+        "args": ["serve", "--mcp", "--path", "{root}"],
+        "env": {"CODEGRAPH_TELEMETRY": "0", "DO_NOT_TRACK": "1", "CODEGRAPH_NO_DOWNLOAD": "1", "CODEGRAPH_MCP_TOOLS": "explore,callers,impact"}
+      }
+    },
+    "instructions_file": "{here}/../skills/change-blast-radius/SKILL.md",
+    "version": "1.6.4",
+    "control": "method-only"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "_status": "UNTESTED. GitNexus (github.com/abhigyanpatwari/GitNexus) is PolyForm Noncommercial 1.0.0. Use at or for a company needs a license from its vendor first. Commands below are from its README as read 2026-11-19; verify them before use.",
+  "baseline": {},
+  "gitnexus": {
+    "index": ["{here}/../vendor/node_modules/.bin/gitnexus", "analyze", "--index-only", "."],
+    "index_env": {"GITNEXUS_NO_UPDATE_NOTIFIER": "1", "DO_NOT_TRACK": "1"},
+    "mcp": {
+      "gitnexus": {
+        "command": "{here}/../vendor/node_modules/.bin/gitnexus",
+        "args": ["mcp"],
+        "env": {"GITNEXUS_NO_UPDATE_NOTIFIER": "1", "DO_NOT_TRACK": "1"}
+      }
+    },
+    "control": "baseline"
+  }
+}
